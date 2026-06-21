@@ -159,26 +159,25 @@ Advanced-Multi-Function-Digital-Clock-System-Using-Verilog-HDL/
 
 ## Screenshots
 
-### Simulation Waveform
+## Simulation Waveform
 
-* simulation_waveform.png
+![Simulation Waveform](screenshots/simulation_waveform.png)
 
-### Clock Counting
+## Clock Counting Waveform
 
-* clock_counting_waveform.png
+![Clock Counting](screenshots/clock_counting_waveform.png)
 
-### UI FSM Verification
+## Alarm Controller Waveform
 
-* ui_fsm_waveform.png
+![Alarm Controller](screenshots/alarm_controller_waveform.png)
 
-### Alarm Controller Verification
+## UI FSM Waveform
 
-* alarm_controller_waveform.png
+![UI FSM](screenshots/ui_fsm_waveform.png)
 
-### Seven Segment Verification
+## Seven Segment Display Waveform
 
-* seven_segment_display_waveform.png
-
+![Seven Segment](screenshots/seven_segment_display_waveform.png)
 ---
 
 ## Learning Outcomes
