@@ -1,0 +1,41 @@
+# Simulation Files
+
+*.vcd
+*.vvp
+*.out
+*.log
+
+# GTKWave Save Files
+
+*.gtkw
+
+# Vivado Files
+
+*.jou
+*.str
+*.cache
+*.hw
+*.runs
+*.sim
+*.ip_user_files
+*.Xil
+
+# ModelSim Files
+
+transcript
+vsim.wlf
+work/
+
+# Temporary Files
+
+*.tmp
+*.bak
+
+# VS Code
+
+.vscode/
+
+# Operating System Files
+
+Thumbs.db
+.DS_Store
